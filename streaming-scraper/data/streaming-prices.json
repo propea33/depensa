@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T20:07:20Z",
-  "scraped_count": 5,
-  "fallback_count": 4,
+  "updated_at": "2026-12-08T01:37:23Z",
+  "scraped_count": 4,
+  "fallback_count": 5,
   "region": "ca",
   "currency": "CAD",
   "plans": [
@@ -25,10 +25,10 @@
       "currency": "CAD",
       "url": "https://www.primevideo.com/",
       "note": "",
-      "scraped_ok": true,
-      "source": "http_regex",
-      "previous_price": 9.99,
-      "delta": 15.01,
+      "scraped_ok": false,
+      "source": "no_price_found",
+      "previous_price": 25.0,
+      "delta": 0.0,
       "price_drop": false
     },
     {
